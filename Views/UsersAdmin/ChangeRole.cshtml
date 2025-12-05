@@ -1,0 +1,27 @@
+﻿@model CodeFirstMVC19_9.ViewModels.ChangeRoleVM
+@{
+    ViewData["Title"] = "Cambiar rol";
+}
+<h2>Cambiar rol</h2>
+<p class="text-muted">@Model.Email — @Model.NombreCompleto</p>
+
+<form asp-action="ChangeRole" method="post">
+    <input type="hidden" asp-for="UserId" />
+    <div class="mb-3">
+        <label class="form-label">Rol actual</label>
+        <input class="form-control" value="@(Model.RolesActuales.Any() ? string.Join(", ", Model.RolesActuales) : "-")" disabled />
+    </div>
+    <div class="mb-3">
+        <label asp-for="RolSeleccionado" class="form-label"></label>
+        <select asp-for="RolSeleccionado" asp-items="Model.RolesDisponibles" class="form-select">
+            <option value="" disabled selected>Seleccione un rol...</option>
+        </select>
+        <span asp-validation-for="RolSeleccionado" class="text-danger"></span>
+    </div>
+    <button class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

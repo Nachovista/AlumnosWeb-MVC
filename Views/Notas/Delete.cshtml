@@ -1,0 +1,10 @@
+﻿@model CodeFirstMVC19_9.Models.Nota
+@{
+    ViewData["Title"] = "Eliminar Nota";
+}
+<h3>¿Eliminar nota @Model.Valor del @Model.Fecha.ToString("dd/MM/yyyy")?</h3>
+<form asp-action="Delete" method="post" class="js-delete">
+    <input type="hidden" asp-for="Id" />
+    <button class="btn btn-danger">Eliminar</button>
+    <a asp-controller="Cursadas" asp-action="Details" asp-route-id="@Model.CursadaId" class="btn btn-secondary">Cancelar</a>
+</form>

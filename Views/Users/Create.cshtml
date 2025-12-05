@@ -1,0 +1,8 @@
+﻿@model CodeFirstMVC19_9.ViewModels.CreateUserVM
+@{
+    ViewData["Title"] = "Nuevo Usuario"; var roles = (IEnumerable<string>)ViewBag.Roles ?? Array.Empty<string>();
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

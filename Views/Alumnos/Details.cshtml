@@ -1,0 +1,27 @@
+﻿@model CodeFirstMVC19_9.Models.Alumno
+@{
+    ViewData["Title"] = "Detalle de Alumno";
+    bool canWrite = User.IsInRole("Admin") || User.IsInRole("Profe");
+}
+<h2>@Model.Apellido, @Model.Nombre</h2>
+<ul class="list-group mb-3">
+    <li class="list-group-item"><strong>Fecha Nac.:</strong> @Model.FechaNacimiento.ToString("dd/MM/yyyy")</li>
+    <li class="list-group-item"><strong>Email:</strong> @Model.Email</li>
+</ul>
+<a asp-action="Resumen" asp-route-id="@Model.Id" class="btn btn-outline-info">Resumen</a>
+
+<a asp-action="Index" class="btn btn-secondary">Volver</a>
+@if (canWrite)
+{
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a>
+}
+
+@if (User.IsInRole("Admin") || User.IsInRole("Profe"))
+{
+    <a class="btn btn-outline-primary"
+       asp-controller="AlumnosMaterias"
+       asp-action="Assign"
+       asp-route-alumnoId="@Model.Id">
+        <i class="fa fa-layer-group"></i> Asignar Materias
+    </a>
+}

@@ -1,0 +1,10 @@
+﻿@model CodeFirstMVC19_9.Models.Alumno
+@{
+    ViewData["Title"] = "Eliminar Alumno";
+}
+<h3>¿Eliminar a @Model.Apellido, @Model.Nombre?</h3>
+<form asp-action="Delete" method="post" class="js-delete">
+    <input type="hidden" asp-for="Id" />
+    <button class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>

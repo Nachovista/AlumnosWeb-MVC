@@ -1,0 +1,41 @@
+﻿@model CodeFirstMVC19_9.ViewModels.AsignarMateriasVM
+@{
+    ViewData["Title"] = "Asignar Materias a Alumno";
+}
+
+<h2>Asignar Materias</h2>
+<p><strong>Alumno:</strong> @Model.AlumnoNombre</p>
+
+<form asp-action="Assign" method="post">
+    <input type="hidden" asp-for="AlumnoId" />
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="mb-3">
+                <label asp-for="AnioLectivo" class="form-label"></label>
+                <input asp-for="AnioLectivo" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="FechaInscripcion" class="form-label"></label>
+                <input asp-for="FechaInscripcion" type="date" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Materias</label>
+                <select asp-for="MateriasSeleccionadas"
+                        asp-items="Model.MateriasOpciones"
+                        class="form-select" multiple size="10"></select>
+                <span asp-validation-for="MateriasSeleccionadas" class="text-danger"></span>
+                <small class="text-muted">Usá Ctrl/Cmd para selección múltiple.</small>
+            </div>
+        </div>
+    </div>
+
+    <button class="btn btn-primary"><i class="fa fa-save"></i> Guardar</button>
+    <a asp-controller="Alumnos" asp-action="Details" asp-route-id="@Model.AlumnoId" class="btn btn-secondary">Volver</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

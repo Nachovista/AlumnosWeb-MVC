@@ -1,0 +1,44 @@
+﻿@model IEnumerable<CodeFirstMVC19_9.Models.Cursada>
+@{
+    ViewData["Title"] = "Listado de Cursadas";
+    bool canWrite = User.IsInRole("Admin") || User.IsInRole("Profe");
+}
+<h2 class="mb-4">Listado de Cursadas</h2>
+
+@if (canWrite)
+{
+    <a asp-action="Create" class="btn btn-success mb-3"><i class="fa fa-plus"></i> Nueva Cursada</a>
+}
+
+<table class="table table-striped datatable">
+    <thead class="table-dark">
+        <tr>
+            <th>Alumno</th>
+            <th>Materia</th>
+            <th>Año Lectivo</th>
+            <th>Inscripción</th>
+            <th style="width:210px">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@($"{c.Alumno.Apellido}, {c.Alumno.Nombre}")</td>
+                <td>@c.Materia.Nombre</td>
+                <td>@c.AnioLectivo</td>
+                <td>@c.FechaInscripcion.ToString("dd/MM/yyyy")</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@c.Id" class="btn btn-info btn-sm">Ver</a>
+                    @if (canWrite)
+                    {
+                        <a asp-action="Edit" asp-route-id="@c.Id" class="btn btn-warning btn-sm">Editar</a>
+                        <form asp-action="Delete" asp-route-id="@c.Id" method="post" class="d-inline js-delete">
+                            <button class="btn btn-danger btn-sm">Eliminar</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

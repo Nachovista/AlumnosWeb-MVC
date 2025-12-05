@@ -1,0 +1,54 @@
+﻿@model CodeFirstMVC19_9.Models.Cursada
+@{
+    ViewData["Title"] = "Detalle de Cursada";
+    bool canWrite = User.IsInRole("Admin") || User.IsInRole("Profe");
+}
+<h3>Cursada de @Model.Alumno.Apellido, @Model.Alumno.Nombre — @Model.Materia.Nombre</h3>
+<p><strong>Año:</strong> @Model.AnioLectivo | <strong>Inscripción:</strong> @Model.FechaInscripcion.ToString("dd/MM/yyyy")</p>
+
+<div class="d-flex justify-content-between align-items-center mb-2">
+    <h4>Notas</h4>
+    @if (canWrite)
+    {
+        <a asp-controller="Notas" asp-action="Create" asp-route-cursadaId="@Model.Id" class="btn btn-success">
+            <i class="fa fa-plus"></i> Agregar Nota
+        </a>
+    }
+</div>
+
+@if (Model.Notas?.Any() == true)
+{
+    <table class="table table-bordered">
+        <thead class="table-light">
+            <tr><th>Fecha</th><th>Valor</th><th style="width:160px">Acciones</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var n in Model.Notas.OrderByDescending(x => x.Fecha))
+            {
+                <tr>
+                    <td>@n.Fecha.ToString("dd/MM/yyyy")</td>
+                    <td>@n.Valor</td>
+                    <td>
+                        @if (canWrite)
+                        {
+                            <a asp-controller="Notas" asp-action="Edit" asp-route-id="@n.Id" class="btn btn-warning btn-sm">Editar</a>
+                            <form asp-controller="Notas" asp-action="Delete" asp-route-id="@n.Id" method="post" class="d-inline js-delete">
+                                <button class="btn btn-danger btn-sm">Eliminar</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <span class="text-muted">Solo lectura</span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="text-muted">Sin notas cargadas.</p>
+}
+
+<a asp-action="Index" class="btn btn-secondary">Volver</a>

@@ -1,0 +1,55 @@
+﻿@page
+@model CodeFirstMVC19_9.Areas.Identity.Pages.Account.RegisterModel
+@{
+    ViewData["Title"] = "Crear usuario";
+}
+
+<h1 class="mb-3">Crear usuario</h1>
+
+<form method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Input.Email" class="form-label"></label>
+        <input asp-for="Input.Email" class="form-control" />
+        <span asp-validation-for="Input.Email" class="text-danger"></span>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="mb-3">
+                <label asp-for="Input.Password" class="form-label"></label>
+                <input asp-for="Input.Password" class="form-control" />
+                <span asp-validation-for="Input.Password" class="text-danger"></span>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="mb-3">
+                <label asp-for="Input.ConfirmPassword" class="form-label"></label>
+                <input asp-for="Input.ConfirmPassword" class="form-control" />
+                <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Input.NombreCompleto" class="form-label"></label>
+        <input asp-for="Input.NombreCompleto" class="form-control" />
+        <span asp-validation-for="Input.NombreCompleto" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Input.RolSeleccionado" class="form-label"></label>
+        <select asp-for="Input.RolSeleccionado" asp-items="Model.Roles" class="form-select">
+            <option value="" disabled selected>Seleccione un rol...</option>
+        </select>
+        <span asp-validation-for="Input.RolSeleccionado" class="text-danger"></span>
+    </div>
+
+    <button class="btn btn-primary"><i class="fa fa-user-plus"></i> Crear</button>
+    <a asp-page="./Login" class="btn btn-secondary">Volver</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

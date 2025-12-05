@@ -1,0 +1,32 @@
+﻿@model CodeFirstMVC19_9.Models.Cursada
+@{
+    ViewData["Title"] = "Nueva Cursada";
+}
+<h2>Nueva Cursada</h2>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label class="form-label">Alumno</label>
+        <select asp-for="AlumnoId" asp-items="ViewBag.AlumnoId" class="form-select"></select>
+        <span asp-validation-for="AlumnoId" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Materia</label>
+        <select asp-for="MateriaId" asp-items="ViewBag.MateriaId" class="form-select"></select>
+        <span asp-validation-for="MateriaId" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Año Lectivo</label>
+        <input asp-for="AnioLectivo" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Fecha de Inscripción</label>
+        <input asp-for="FechaInscripcion" type="date" class="form-control" />
+    </div>
+    <button class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Volver</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

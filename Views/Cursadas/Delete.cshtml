@@ -1,0 +1,11 @@
+﻿@model CodeFirstMVC19_9.Models.Materia
+@{
+    ViewData["Title"] = "Eliminar Cursada";
+}
+<h3>¿Eliminar @Model.Nombre?</h3>
+<form asp-action="Delete" method="post" class="js-delete">
+    <input type="hidden" asp-for="Id" />
+    <button class="btn btn-danger">Eliminar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
+

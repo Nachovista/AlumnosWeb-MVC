@@ -1,0 +1,41 @@
+﻿@page
+@model AccessDeniedModel
+@{
+    ViewData["Title"] = "Acceso denegado";
+}
+
+<header class="my-4">
+    <h1 class="text-danger">@ViewData["Title"]</h1>
+    <p class="text-danger">
+        No tenés permisos para acceder a este recurso.
+    </p>
+
+    @if (User?.Identity?.IsAuthenticated ?? false)
+    {
+        <p class="text-muted">
+            Estás autenticado como <strong>@User.Identity?.Name</strong>.
+            Roles actuales:
+            <span class="badge bg-secondary">
+                @{
+                    var roles = new[]{
+                        User.IsInRole("Admin") ? "Admin" : null,
+                        User.IsInRole("Profe") ? "Profe" : null,
+                        User.IsInRole("Alumno") ? "Alumno" : null
+                        }.Where(r => r != null);
+                    @:(@string.Join(", ", roles.DefaultIfEmpty("sin rol")))
+                }
+            </span>
+            . Si necesitás acceso, contactá al administrador.
+        </p>
+    }
+    else
+    {
+        <p class="text-muted">
+            No estás autenticado. <a asp-area="Identity" asp-page="/Account/Login">Iniciar sesión</a>.
+        </p>
+    }
+
+    <a asp-controller="Home" asp-action="Index" class="btn btn-outline-primary mt-2">
+        Volver al inicio
+    </a>
+</header>

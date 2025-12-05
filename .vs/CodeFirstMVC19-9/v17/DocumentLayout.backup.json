@@ -1,0 +1,1369 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\viewmodels\\asignarmateriasvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:viewmodels\\asignarmateriasvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\viewmodels\\changerolevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:viewmodels\\changerolevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\viewmodels\\alumnoresumenvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:viewmodels\\alumnoresumenvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\usersadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\usersadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\migrations\\20250920003051_primermigracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\migrations\\20250920003051_primermigracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\migrations\\20250927204930_domainmodels_alumno_materia_cursada_nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\migrations\\20250927204930_domainmodels_alumno_materia_cursada_nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\usersadmin\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\usersadmin\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\usersadmin\\changerole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\usersadmin\\changerole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\usersadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\usersadmin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\viewmodels\\resetpasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:viewmodels\\resetpasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\resumen.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\resumen.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\alumnoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\alumnoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnosmaterias\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnosmaterias\\assign.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\alumnosmateriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\alumnosmateriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\viewmodels\\createuservm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:viewmodels\\createuservm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\notas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\notas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\notas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\notas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\materias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\materias\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\materias\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\materias\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\cursadas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\cursadas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\cursadas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\cursadas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\alumnos\\_alumnoform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\alumnos\\_alumnoform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\notas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\notas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\cursadas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\cursadas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\cursadas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\cursadas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\cursadas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\cursadas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\materias\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\materias\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\materias\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\materias\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\views\\materias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:views\\materias\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\notascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\cursadascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\cursadascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\cursada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\cursada.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\codefirstmvc19_9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:codefirstmvc19_9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\manage\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\manage\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\migrations\\20250927204957_initialidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\migrations\\20250927204957_initialidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\manage\\managenavpages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\models\\dummyemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:models\\dummyemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\migrations\\00000000000000_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\data\\migrations\\20250920003051_primermigracion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:data\\migrations\\20250920003051_primermigracion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|c:\\users\\nacho\\source\\repos\\codefirstmvc19-9\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{9276B5BD-9657-4830-905F-DE75615D973F}|CodeFirstMVC19_9.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 219,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T00:49:29.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsersAdminController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\UsersAdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersAdminController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\UsersAdminController.cs",
+              "RelativeToolTip": "Controllers\\UsersAdminController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAUwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:26:26.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlumnoResumenVM.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\AlumnoResumenVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AlumnoResumenVM.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\AlumnoResumenVM.cs",
+              "RelativeToolTip": "ViewModels\\AlumnoResumenVM.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:19:19.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AsignarMateriasVM.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\AsignarMateriasVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\AsignarMateriasVM.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\AsignarMateriasVM.cs",
+              "RelativeToolTip": "ViewModels\\AsignarMateriasVM.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:06:16.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T01:02:39.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:37:13.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:41:20.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250920003051_PrimerMigracion.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250920003051_PrimerMigracion.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250920003051_PrimerMigracion.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250920003051_PrimerMigracion.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250920003051_PrimerMigracion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:30:51.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:19:55.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChangeRoleVM.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\ChangeRoleVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ChangeRoleVM.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\ChangeRoleVM.cs",
+              "RelativeToolTip": "ViewModels\\ChangeRoleVM.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:24:56.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T01:07:02.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T18:15:22.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T18:23:26.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T18:27:21.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:25:00.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T23:41:48.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T18:30:23.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:47:04.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T18:25:21.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250927204930_DomainModels_Alumno_Materia_Cursada_Nota.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250927204930_DomainModels_Alumno_Materia_Cursada_Nota.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250927204930_DomainModels_Alumno_Materia_Cursada_Nota.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250927204930_DomainModels_Alumno_Materia_Cursada_Nota.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250927204930_DomainModels_Alumno_Materia_Cursada_Nota.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAQwFIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:49:30.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T18:26:11.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T18:30:19.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T00:52:47.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ResetPasswordVM.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\ResetPasswordVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ResetPasswordVM.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\ResetPasswordVM.cs",
+              "RelativeToolTip": "ViewModels\\ResetPasswordVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T21:25:44.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:47:12.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\UsersAdmin\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\UsersAdmin\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\UsersAdmin\\ResetPassword.cshtml",
+              "RelativeToolTip": "Views\\UsersAdmin\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T21:28:33.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\UsersAdmin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\UsersAdmin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\UsersAdmin\\Index.cshtml",
+              "RelativeToolTip": "Views\\UsersAdmin\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T21:27:27.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChangeRole.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\UsersAdmin\\ChangeRole.cshtml",
+              "RelativeDocumentMoniker": "Views\\UsersAdmin\\ChangeRole.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\UsersAdmin\\ChangeRole.cshtml",
+              "RelativeToolTip": "Views\\UsersAdmin\\ChangeRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-01T21:28:03.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedData.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\SeedData.cs",
+              "RelativeToolTip": "Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:39:06.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:39:39.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:41:24.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:54:41.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Index.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:56:25.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T00:25:26.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:37:36.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Resumen.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Resumen.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Resumen.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Resumen.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Resumen.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:21:13.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ConfirmEmail.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T23:00:03.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Details.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Details.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:31:52.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T23:00:20.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:42:33.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:07:07.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AlumnosMateriasController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\AlumnosMateriasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlumnosMateriasController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\AlumnosMateriasController.cs",
+              "RelativeToolTip": "Controllers\\AlumnosMateriasController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAqwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T22:07:41.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Assign.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\AlumnosMaterias\\Assign.cshtml",
+              "RelativeDocumentMoniker": "Views\\AlumnosMaterias\\Assign.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\AlumnosMaterias\\Assign.cshtml",
+              "RelativeToolTip": "Views\\AlumnosMaterias\\Assign.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T22:09:27.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AlumnosController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\AlumnosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlumnosController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\AlumnosController.cs",
+              "RelativeToolTip": "Controllers\\AlumnosController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAqwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:51:42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CreateUserVM.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\CreateUserVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CreateUserVM.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ViewModels\\CreateUserVM.cs",
+              "RelativeToolTip": "ViewModels\\CreateUserVM.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T21:39:47.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Notas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Notas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Notas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Notas\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:22:00.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materias\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Materias\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:06:57.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materias\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Create.cshtml",
+              "RelativeToolTip": "Views\\Materias\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:05:54.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Notas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Notas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Notas\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Notas\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:22:30.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursadas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Cursadas\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:17:12.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursadas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Cursadas\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:16:38.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:31:27.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Create.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:31:01.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:32:19.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "_AlumnoForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\_AlumnoForm.cshtml",
+              "RelativeDocumentMoniker": "Views\\Alumnos\\_AlumnoForm.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Alumnos\\_AlumnoForm.cshtml",
+              "RelativeToolTip": "Views\\Alumnos\\_AlumnoForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:30:36.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:28:34.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Notas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Notas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Notas\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Notas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:22:59.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursadas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Cursadas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:19:03.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursadas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Details.cshtml",
+              "RelativeToolTip": "Views\\Cursadas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:18:24.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cursadas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Cursadas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cursadas\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:16:09.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materias\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Materias\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:09:08.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materias\\Details.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Details.cshtml",
+              "RelativeToolTip": "Views\\Materias\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:08:25.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Materias\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Views\\Materias\\Index.cshtml",
+              "RelativeToolTip": "Views\\Materias\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T21:04:31.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "NotasController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\NotasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\NotasController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\NotasController.cs",
+              "RelativeToolTip": "Controllers\\NotasController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:54:08.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CursadasController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\CursadasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CursadasController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\CursadasController.cs",
+              "RelativeToolTip": "Controllers\\CursadasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:53:06.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "MateriasController.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\MateriasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MateriasController.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Controllers\\MateriasController.cs",
+              "RelativeToolTip": "Controllers\\MateriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:52:31.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "20250927204957_InitialIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250927204957_InitialIdentity.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250927204957_InitialIdentity.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250927204957_InitialIdentity.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250927204957_InitialIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:49:57.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Nota.cs",
+              "RelativeDocumentMoniker": "Models\\Nota.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Nota.cs",
+              "RelativeToolTip": "Models\\Nota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:36:38.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Cursada.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Cursada.cs",
+              "RelativeDocumentMoniker": "Models\\Cursada.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Cursada.cs",
+              "RelativeToolTip": "Models\\Cursada.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:36:07.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Materia.cs",
+              "RelativeDocumentMoniker": "Models\\Materia.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Materia.cs",
+              "RelativeToolTip": "Models\\Materia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:35:42.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Alumno.cs",
+              "RelativeDocumentMoniker": "Models\\Alumno.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\Alumno.cs",
+              "RelativeToolTip": "Models\\Alumno.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:33:45.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:20:02.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T20:07:42.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "ManageNavPages.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Manage\\ManageNavPages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:07:08.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "DummyEmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\DummyEmailSender.cs",
+              "RelativeDocumentMoniker": "Models\\DummyEmailSender.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Models\\DummyEmailSender.cs",
+              "RelativeToolTip": "Models\\DummyEmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:27:10.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CodeFirstMVC19_9.csproj",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\CodeFirstMVC19_9.csproj",
+              "RelativeDocumentMoniker": "CodeFirstMVC19_9.csproj",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\CodeFirstMVC19_9.csproj",
+              "RelativeToolTip": "CodeFirstMVC19_9.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-27T20:06:00.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "00000000000000_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "RelativeToolTip": "Data\\Migrations\\00000000000000_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:06:41.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-27T20:07:04.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "20250920003051_PrimerMigracion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250920003051_PrimerMigracion.Designer.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250920003051_PrimerMigracion.Designer.cs",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\Data\\Migrations\\20250920003051_PrimerMigracion.Designer.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250920003051_PrimerMigracion.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T20:06:52.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\nacho\\source\\repos\\CodeFirstMVC19-9\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-20T00:37:49.017Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 183,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
